@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sparkflow"
+version = "0.0.1"
+description = "Pyspark based data processing tool with integrated flow builder"
+readme = "README.md"
+requires-python = ">=3.13"
+license-files = ["LICENSE"]
+authors = [{ name="Franco Bottinelli", email="fran.bottinelli@gmail.com" }]
+urls = { "Homepage" = "https://github.com/FrancoBottinelli/sparkflow" }
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["sparkflow*"]

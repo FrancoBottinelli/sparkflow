@@ -1,0 +1,24 @@
+{
+  "author": "Franco Bottinelli",
+  "date_created": "2025-08-24 21:28:08.308259",
+  "vars": {
+    "module_paths": {
+      "root": "modules"
+    },
+    "input_file_path": "value",
+    "accepted_file_formats": [".json"]
+  },
+  "steps": [
+    {
+      "id": "gi312uhgoie2hg",
+      "module": "{module_paths.root}.ingest.file.File",
+      "resolve": null,
+      "reject": "hewgohweqogihe",
+      "pos_x": 1,
+      "pos_y": 3,
+      "configuration": {
+        "output_path": "some_path"
+      }
+    }
+  ]
+}
